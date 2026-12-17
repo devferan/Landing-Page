@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style02.css">
+    <script src="script02.js" defer></script> 
+    <title>Drum Practice Companion</title>
+</head>
+<body>
+<header>
+  <h1>Drum Practice Companion</h1>
+  <p>This app is a simple tool to help you practice your drumming skills.</p>
+  <button class="theme-toggle" type="button" aria-label="Switch to light mode">Light mode</button>
+</header>
+<main>
+  <h2>Today's Drum Challenge</h2>
+  <div id="challenge-display"></div>
+  <button id="generate-btn" type="button">Generate New Challenge</button>
+
+  <section id="challenge-details">
+    <h3>Challenge Instructions</h3>
+    <p id="exercise-instruction"></p>
+
+    <h4>Practice Duration</h4>
+    <p id="practice-duration"></p>
+  </section>
+  <section id="exercise-category">
+    <h2>Exercise Category</h2>
+    <p id="category-name"></p>
+  </section>
+  <section id="practice-progress">
+    <h3>Practice Progress</h3>
+    <p id="progress-display">You have completed <span id="completed-count">0</span> out of <span id="total-count">0</span> exercises.</p> 
+  </section>
+  <section id="practice-history">
+    <h3>Practice History</h3>
+    <button id="clear-history-btn">Clear History</button>
+    <p id="history-empty">No practices recorded yet.</p>
+    <ul id="practice-list" aria-live="polite"></ul>
+  </section>
+  <button id="complete-btn" type="button">Mark as completed</button>
+  <section id="practice-timer">
+    <h3>Practice Timer</h3>
+<p id="timer-display">00:00</p>
+<button id="start-timer">Start</button>
+<button id="pause-timer">Pause</button>
+<button id="reset-timer">Reset</button>
+
+  </section>
+  <section id="metronome">
+    <h3>Metronome</h3>
+    <p id="bpm-display">80 BPM</p>
+    <div class="tempo-controls">
+      <button id="decrease-bpm" type="button">-</button>
+      <button id="increase-bpm" type="button">+</button>
+    </div>
+    <div class="metronome-controls">
+      <button id="start-metronome" type="button">Start</button>
+      <button id="stop-metronome" type="button">Stop</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>
